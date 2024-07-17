@@ -19,7 +19,9 @@ Such as [Snippety](https://github.com/jayrinaldime/ollama-straico-apiproxy/wiki/
 ## What does this project do ? 
 
 Ollama-Straico-APIProxy mimics the server specs of Ollama but all the request processing (chat completions) are handed to Straico. 
-This means any Ollama capable application can now work with Straico. 
+Since the LLM processing is not processed locally, we don't have issue with any hardware restrictions.
+It also means any Ollama capable application can now work with Straico. 
+
 
 ## Known Working Integrations
 
