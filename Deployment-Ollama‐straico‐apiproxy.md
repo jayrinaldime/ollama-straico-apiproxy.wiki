@@ -31,6 +31,8 @@
    ``` 
    - STRAICO_API_KEY=ko-111111111111111111111111111111111111111111111111
    ``` 
+1. Save the file "docker-compose.yaml" 
+
 1. Open Terminal app and type 
    ``` bash 
    $ cd ~/Desktop/ollama_straico
