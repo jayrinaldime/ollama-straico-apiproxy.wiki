@@ -5,8 +5,7 @@ No need to create your own Virtual Private Server (VPS).
 
 ## Demo 
 
-If you want to see a demo version of the proxy. You can connect to [https://straicoproxy.jayrinaldi.me](https://straicoproxy.jayrinaldi.me/). 
-This is not connected to any account. It will just send a static response. This is great to see if an app will work with the proxy without too much effort.
+If you want to see a demo version of the proxy, you can connect to [https://straicoproxy.jayrinaldi.me](https://straicoproxy.jayrinaldi.me/). This is not connected to any account. It will just send a static response. Anyone can use this to see if an app will work with the proxy without too much effort.
 
 ## Why Would I Need This?
 
