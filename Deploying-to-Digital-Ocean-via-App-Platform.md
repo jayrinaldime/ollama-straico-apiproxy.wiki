@@ -3,6 +3,11 @@ This wiki is guide to deploy Straico Proxy to DigitalOcean App Platform.
 Using App Platform is the easiest way to deploy in DigitalOcean.
 No need to create your own Virtual Private Server (VPS).
 
+## Demo 
+
+If you want to see a demo version of the proxy. You can connect to [https://straicoproxy.jayrinaldi.me](https://straicoproxy.jayrinaldi.me/). 
+This is not connected to any account. It will just send a static response. This is great to see if an app will work with the proxy without too much effort.
+
 ## Why Would I Need This?
 
 I have no idea. However, some people on Discord have asked me a few times how to do it. So here I am, creating a tutorial document.
@@ -68,3 +73,7 @@ But when I ask them why they would need this, here is what they said:
   * ![Done](https://github.com/user-attachments/assets/47d46c9e-49ce-462b-beea-652d6e84bda0)
   * Enjoy
   * ![Check](https://github.com/user-attachments/assets/f77bc1d7-11aa-4a7b-9904-21fe861624ed)
+
+
+
+
