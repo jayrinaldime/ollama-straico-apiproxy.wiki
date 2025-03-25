@@ -1,6 +1,6 @@
-|          | chat | structured output| function calling | 
-| -------- | ------- | ------- | ------- |
-| Ollama Chat  | &check; | &check; | &check; |
-| OpenAI Chat Completion  | &check; | &check; | &check; |
-| OpenAI Request  | &cross; | &cross; |  &cross; |
-| Anthropic | &check; | &cross; |  &cross; |
+|          | chat | vision | structured output| function calling | 
+| -------- | ------- | ------- | ------- | ------- |
+| Ollama Chat  | &check; | <span class="checked">✔</span> | &check; | &check; |
+| OpenAI Chat Completion | <span class="checked">✔</span> | &check; | &check; | &check; |
+| OpenAI Request  | &cross; | &cross; | &cross; |  &cross; | 
+| Anthropic | &check; | &cross; | &cross; | &cross; | 
