@@ -4,6 +4,7 @@
 * `STRAICO_PLATFORM_ACCESS_TOKEN` **optional** 
    - When defined will allow you to use *vision*, *text to speech* and *speech to text* that is only available in the straico web platform. 
    - Free models are not accessible in this mode. 
+   - Please see [guide to get access token](https://github.com/jayrinaldime/ollama-straico-apiproxy/wiki/Get-Access-Token) 
 
 * `LOG_LEVEL` defaults to `ERROR`
 * `ALIAS_*`
